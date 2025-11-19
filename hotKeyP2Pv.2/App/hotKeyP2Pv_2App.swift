@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct hotKeyP2Pv_2App: App {
+
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TemplateListView()
         }
     }
 }
